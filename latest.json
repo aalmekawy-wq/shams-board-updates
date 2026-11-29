@@ -4,5 +4,17 @@
   "month": "2026-11",
   "file": "pack-2026-11-29T06-57-49-515Z.shamspack",
   "at": "2026-11-29T06:57:49.515Z"
+ },
+ "pharmacy": {
+  "version": "1.1.1",
+  "file": "pharmacy-1.1.1.shamsupd",
+  "notes": [
+   "شاشة جديدة: Private Label Performance — مبيعات Private Label من أكواد الأصناف والهدف بتاعك",
+   "CAWSA Analysis اتعملت من جديد: فرعك مقابل المنطقة + ترتيب فروع المنطقة + نصيحة لكل قسم",
+   "Sales Growth Plan بدل Monthly Plan: خطة مرتبة بالفلوس + ليستة الأصناف اللي محتاجة طلب",
+   "كل المبيعات بتتحسب من غير ضريبة"
+  ],
+  "mandatory": true,
+  "at": "2026-11-29T08:18:04.628Z"
  }
 }
