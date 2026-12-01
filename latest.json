@@ -40,5 +40,12 @@
   ],
   "mandatory": false,
   "at": "2026-12-01T04:55:23.252Z"
+ },
+ "shell": {
+  "pharmacy": {
+   "version": "1.2.5",
+   "file": "shell-pharmacy-1.2.5.shamsshell",
+   "at": "2026-12-01T05:22:27.441Z"
+  }
  }
 }
