@@ -6,13 +6,11 @@
   "at": "2026-12-13T17:58:40.536Z"
  },
  "pharmacy": {
-  "version": "1.5.9",
-  "file": "pharmacy-1.5.9.shamsupd",
-  "notes": [
-   "كارت الصنف: تصحيح قراءة الأصناف التي يكمل كارتها في صفحة جديدة، فأصبح الرصيد والمبيعات مطابقة لسطر Total في الكارت"
-  ],
-  "mandatory": false,
-  "at": "2026-12-14T08:40:10.370Z"
+  "version": "1.5.10",
+  "file": "pharmacy-1.5.10.shamsupd",
+  "notes": [],
+  "mandatory": true,
+  "at": "2026-12-14T09:29:11.185Z"
  },
  "admin": {
   "version": "1.5.9",
