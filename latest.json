@@ -27,11 +27,11 @@
   "at": "2026-12-03T07:21:30.590Z"
  },
  "publisher": {
-  "version": "1.5.20",
-  "file": "publisher-1.5.20.shamsupd",
+  "version": "1.5.21",
+  "file": "publisher-1.5.21.shamsupd",
   "notes": [],
   "mandatory": true,
-  "at": "2026-12-17T12:29:03.848Z"
+  "at": "2026-12-17T13:08:20.128Z"
  },
  "shell": {
   "pharmacy": {
