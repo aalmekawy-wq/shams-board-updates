@@ -6,11 +6,11 @@
   "at": "2026-12-23T19:34:53.971Z"
  },
  "pharmacy": {
-  "version": "1.5.36",
-  "file": "pharmacy-1.5.36.shamsupd",
+  "version": "1.5.37",
+  "file": "pharmacy-1.5.37.shamsupd",
   "notes": [],
   "mandatory": false,
-  "at": "2026-12-23T22:44:02.910Z"
+  "at": "2026-12-23T23:13:25.617Z"
  },
  "admin": {
   "version": "1.5.36",
