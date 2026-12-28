@@ -13,13 +13,13 @@
   "at": "2026-12-28T08:40:03.457Z"
  },
  "admin": {
-  "version": "1.5.50",
-  "file": "admin-1.5.50.shamsupd",
+  "version": "1.5.51",
+  "file": "admin-1.5.51.shamsupd",
   "notes": [
-   "العروض: قائمة العروض الملغاة تُصدَّر إلى ملف Excel مع اختيار مكان الحفظ بدلًا من طباعتها"
+   "إزالة زر تصدير Excel من شاشات Target Achievement وNear-Expiry Manager وCAWSA Analysis"
   ],
   "mandatory": false,
-  "at": "2026-12-27T07:17:43.229Z"
+  "at": "2026-12-28T08:41:02.895Z"
  },
  "control": {
   "id": "ctl-2026-12-03T07-21-30-590Z",
