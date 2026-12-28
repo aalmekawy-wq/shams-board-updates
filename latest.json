@@ -13,13 +13,13 @@
   "at": "2026-12-28T08:40:03.457Z"
  },
  "admin": {
-  "version": "1.5.51",
-  "file": "admin-1.5.51.shamsupd",
+  "version": "1.5.52",
+  "file": "admin-1.5.52.shamsupd",
   "notes": [
-   "إزالة زر تصدير Excel من شاشات Target Achievement وNear-Expiry Manager وCAWSA Analysis"
+   "النشر: قبل نشر العروض تظهر أسماء الأصناف غير الموجودة في ملف الأصناف، ويتوقف النشر حتى تؤكد"
   ],
   "mandatory": false,
-  "at": "2026-12-28T08:41:02.895Z"
+  "at": "2026-12-28T09:08:44.586Z"
  },
  "control": {
   "id": "ctl-2026-12-03T07-21-30-590Z",
