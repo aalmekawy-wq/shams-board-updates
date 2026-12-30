@@ -13,13 +13,14 @@
   "at": "2026-12-28T12:13:48.405Z"
  },
  "admin": {
-  "version": "1.5.56",
-  "file": "admin-1.5.56.shamsupd",
+  "version": "1.5.57",
+  "file": "admin-1.5.57.shamsupd",
   "notes": [
-   "Pricing: ضبط الفاتورة على عرض ورق Bixolon، وطباعة أسرع، وزر New في Price Check"
+   "تحديث الشاشات فور تسجيل كل ملف، وفتح الشهر الجديد تلقائيًا في Private Label وSales Growth Plan",
+   "Upload Files: رسالة أثناء قراءة الملف، وتنبيه إذا بقي سؤال دون إجابة"
   ],
   "mandatory": false,
-  "at": "2026-12-28T12:12:14.654Z"
+  "at": "2026-12-30T05:11:33.169Z"
  },
  "control": {
   "id": "ctl-2026-12-30T04-11-34-866Z",
